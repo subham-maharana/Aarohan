@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@utility font-features-* {
+  font-feature-settings: --value([*]);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FAFAFA;
+  color: #0E0B0A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
