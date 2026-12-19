@@ -9,12 +9,15 @@ export default function Home() {
               <div className="content-center items-center flex shrink-0 gap-4 size-min">
                 <div className="content-center items-center self-stretch flex shrink-0 w-min gap-3">
                   <div className="shrink-0">
-                    <div className="content-center items-center flex justify-center gap-1.5 size-min">
-                      <div className="aspect-[3.375/1] shrink-0 w-27 relative">
-                        <div className="absolute inset-0">
-                          <div className="aspect-[auto_108/32] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/7G2XHD2F537T6PG3YTN7A5QXQ5.svg)' }} />
-                        </div>
-                      </div>
+                    <div className="content-center items-center flex justify-center gap-2.5 size-min">
+                      <svg width="24" height="26" viewBox="0 0 32 34" fill="none" aria-hidden="true" className="shrink-0">
+                        <path d="M10 10L16 3L22 10" stroke="#CCCCCC" strokeWidth="2.8" strokeLinecap="square" strokeLinejoin="miter" />
+                        <path d="M7 19L16 9L25 19" stroke="#7A7A7A" strokeWidth="3.2" strokeLinecap="square" strokeLinejoin="miter" />
+                        <path d="M3 30L16 15L29 30" stroke="#0E0B0A" strokeWidth="3.8" strokeLinecap="square" strokeLinejoin="miter" />
+                      </svg>
+                      <span className="font-['Geist',sans-serif] font-bold uppercase tracking-[0.22em] whitespace-pre text-[#0E0B0A] text-[15px]/5">
+                        AAROHAN
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -1311,6 +1314,323 @@ export default function Home() {
                   A repeatable global format meets falling sensing and AI costs.
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="[font-synthesis:none] wrap-anywhere content-center items-center h-min flex flex-col shrink-0 w-full order-1003 overflow-clip bg-[#111110] antialiased text-xs/4">
+        <div className="h-min grid shrink-0 auto-rows-min grid-cols-[repeat(12,minmax(50px,1fr))] grid-rows-[repeat(1,min-content)] w-[94%] justify-center max-w-336 pt-20 pb-12 gap-x-8 gap-y-14">
+          <div className="[align-self:start] h-min flex flex-col col-start-[span_5] w-full [justify-self:start]">
+            <div className="h-6 shrink-0 flex items-center gap-2.5">
+              <svg width="22" height="24" viewBox="0 0 32 34" fill="none" aria-hidden="true" className="shrink-0">
+                <path d="M10 10L16 3L22 10" stroke="#525252" strokeWidth="2.8" strokeLinecap="square" strokeLinejoin="miter" />
+                <path d="M7 19L16 9L25 19" stroke="#A3A3A3" strokeWidth="3.2" strokeLinecap="square" strokeLinejoin="miter" />
+                <path d="M3 30L16 15L29 30" stroke="#F4F3EF" strokeWidth="3.8" strokeLinecap="square" strokeLinejoin="miter" />
+              </svg>
+              <span className="font-['Geist',sans-serif] font-bold uppercase tracking-[0.22em] whitespace-pre text-[#F4F3EF] text-[15px]/5">
+                AAROHAN
+              </span>
+            </div>
+            <div className="h-min flex flex-col shrink-0 w-full [max-width:384px] pt-10.25 pb-7 gap-2.5">
+              <div className="flex flex-col shrink-0 w-full">
+                <div>
+                  <div className="font-['Mona_Sans',system-ui] wrap-anywhere [font-variation-settings:'wght'_400] [letter-spacing:-0.6px] inline-block text-[#F4F3EF] text-2xl/7.5">
+                    Product notes, once a month.
+                  </div>
+                </div>
+              </div>
+              <div className="flex flex-col shrink-0 w-full">
+                <div className="font-['Mona_Sans',sans-serif] wrap-anywhere [font-variation-settings:'wght'_400] [letter-spacing:-0.102px] text-[#A6A59F] text-[17px]/[27.2px]">
+                  What shipped, what we measured, and what we got wrong. No tracking pixels.
+                </div>
+              </div>
+            </div>
+            <div className="content-center items-center h-min flex shrink-0 w-full max-w-md rounded-sm overflow-clip relative">
+              <div className="items-center h-12 flex basis-0 grow shrink-0 w-px px-4 overflow-clip min-w-0 relative bg-[#1C1C1A]">
+                <div className="h-full flex basis-[0%] grow min-w-0 items-center overflow-clip">
+                  <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] [letter-spacing:-0.096px] h-[22.4px] w-full text-ellipsis whitespace-pre wrap-normal shrink-0 text-[#A6A59F] text-base/[19.2px] line-clamp-1">
+                    you@company.com
+                  </div>
+                </div>
+              </div>
+              <div className="h-12 shrink-0 relative">
+                <div className="content-center items-center h-full flex w-min justify-center min-h-11.5 text-center px-5 rounded-sm overflow-clip gap-2.5 relative bg-[#FF5F1F]">
+                  <div className="shrink-0 left-0 absolute top-0 bg-[#F4F3EF] size-full" />
+                  <div className="flex flex-col shrink-0 z-1 relative">
+                    <div className="font-['Mona_Sans',sans-serif] text-start [font-variation-settings:'wght'_500] [letter-spacing:-0.09px] whitespace-pre wrap-normal text-[#111110] text-[15px]/3.75">
+                      Subscribe
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="[align-self:start] h-min grid auto-rows-min col-start-[span_7] grid-cols-[repeat(4,minmax(50px,1fr))] grid-rows-[repeat(1,min-content)] w-full justify-center [justify-self:start] gap-10">
+            <div className="[align-self:start] h-min flex flex-col w-full justify-self-center gap-5.75">
+              <div className="flex flex-col shrink-0 w-full">
+                <div className="font-['Mona_Sans',sans-serif] wrap-anywhere [font-variation-settings:'wght'_400] [letter-spacing:-0.084px] text-[#A6A59F] text-sm/[20.02px]">
+                  Platform
+                </div>
+              </div>
+              <div className="h-min flex flex-col shrink-0 w-full gap-3.75">
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Build
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Run
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Grade
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Integrations
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Security
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Pricing
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="[align-self:start] h-min flex flex-col w-full justify-self-center gap-5.75">
+              <div className="flex flex-col shrink-0 w-full">
+                <div className="font-['Mona_Sans',sans-serif] wrap-anywhere [font-variation-settings:'wght'_400] [letter-spacing:-0.084px] text-[#A6A59F] text-sm/[20.02px]">
+                  Solutions
+                </div>
+              </div>
+              <div className="h-min flex flex-col shrink-0 w-full gap-3.75">
+                <div className="flex shrink-0 size-min">
+                  <div className="flex flex-col shrink-0">
+                    <div>
+                      <div>
+                        <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                          Retail
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex shrink-0 size-min">
+                  <div className="flex flex-col shrink-0">
+                    <div>
+                      <div>
+                        <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                          Banking
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex shrink-0 size-min">
+                  <div className="flex flex-col shrink-0">
+                    <div>
+                      <div>
+                        <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                          Insurance
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex shrink-0 size-min">
+                  <div className="flex flex-col shrink-0">
+                    <div>
+                      <div>
+                        <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                          Telecom
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex shrink-0 size-min">
+                  <div className="flex flex-col shrink-0">
+                    <div>
+                      <div>
+                        <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                          Travel
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex shrink-0 size-min">
+                  <div className="flex flex-col shrink-0">
+                    <div>
+                      <div>
+                        <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                          Healthcare
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="[align-self:start] h-min flex flex-col w-full justify-self-center gap-5.75">
+              <div className="flex flex-col shrink-0 w-full">
+                <div className="font-['Mona_Sans',sans-serif] wrap-anywhere [font-variation-settings:'wght'_400] [letter-spacing:-0.084px] text-[#A6A59F] text-sm/[20.02px]">
+                  Resources
+                </div>
+              </div>
+              <div className="h-min flex flex-col shrink-0 w-full gap-3.75">
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Blog
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Customers
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Changelog
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Search
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="[align-self:start] h-min flex flex-col w-full justify-self-center gap-5.75">
+              <div className="flex flex-col shrink-0 w-full">
+                <div className="font-['Mona_Sans',sans-serif] wrap-anywhere [font-variation-settings:'wght'_400] [letter-spacing:-0.084px] text-[#A6A59F] text-sm/[20.02px]">
+                  Company
+                </div>
+              </div>
+              <div className="h-min flex flex-col shrink-0 w-full gap-3.75">
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        About
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Careers
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Contact
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Privacy
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col shrink-0">
+                  <div>
+                    <div>
+                      <div className="font-['Mona_Sans',system-ui] [font-variation-settings:'wght'_400] inline-block whitespace-pre wrap-normal text-[#F4F3EF] text-[15px]/6">
+                        Terms
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-center items-center h-min flex shrink-0 w-[94%] justify-between max-w-336 py-8">
+          <div className="flex flex-col shrink-0">
+            <div className="font-['Mona_Sans',sans-serif] [font-variation-settings:'wght'_400] [letter-spacing:-0.084px] whitespace-pre wrap-normal text-[#A6A59F] text-sm/[20.02px]">
+              © 2026 Aarohan. All rights reserved.
+            </div>
+          </div>
+          <div className="content-center items-center flex shrink-0 gap-1 size-min">
+            <div className="shrink-0 size-10 content-center items-center flex justify-center rounded-sm">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M13.631 13.635H11.262V9.922C11.262 9.037 11.244 7.897 10.027 7.897C8.792 7.897 8.603 8.861 8.603 9.857V13.635H6.234V6H8.51V7.041H8.541C8.859 6.441 9.632 5.807 10.787 5.807C13.188 5.807 13.632 7.387 13.632 9.444V13.635ZM3.558 4.955C3.193 4.956 2.843 4.811 2.584 4.553C2.326 4.294 2.182 3.944 2.183 3.579C2.183 2.819 2.799 2.203 3.559 2.203C4.319 2.204 4.935 2.82 4.935 3.58C4.934 4.34 4.318 4.956 3.558 4.955M4.746 13.635H2.37V6H4.746V13.635ZM14.817 0H1.181C0.528 0 0 0.516 0 1.153V14.847C0 15.485 0.528 16 1.181 16H14.815C15.467 16 16 15.485 16 14.847V1.153C16 0.516 15.467 0 14.815 0Z" fill="#A6A59F" />
+              </svg>
+            </div>
+            <div className="shrink-0 size-10 content-center items-center flex justify-center rounded-sm">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M9.489 6.775L15.318 0H13.937L8.876 5.883L4.834 0H0.172L6.284 8.895L0.172 16H1.553L6.897 9.788L11.166 16H15.828L9.489 6.775ZM7.598 8.974L6.979 8.088L2.051 1.04H4.172L8.149 6.728L8.768 7.614L13.937 15.007H11.816L7.598 8.974Z" fill="#A6A59F" />
+              </svg>
+            </div>
+            <div className="shrink-0 size-10 content-center items-center flex justify-center rounded-sm">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 0.198C3.58 0.198 0 3.78 0 8.198C0 11.733 2.292 14.731 5.47 15.788C5.87 15.863 6.017 15.616 6.017 15.403C6.017 15.213 6.01 14.71 6.007 14.043C3.781 14.526 3.312 12.97 3.312 12.97C2.948 12.047 2.422 11.8 2.422 11.8C1.697 11.304 2.478 11.314 2.478 11.314C3.281 11.37 3.703 12.138 3.703 12.138C4.417 13.361 5.576 13.008 6.033 12.803C6.105 12.286 6.311 11.933 6.54 11.733C4.763 11.533 2.896 10.845 2.896 7.78C2.896 6.907 3.206 6.193 3.719 5.633C3.629 5.431 3.359 4.618 3.789 3.516C3.789 3.516 4.459 3.301 5.989 4.336C6.629 4.158 7.309 4.07 7.989 4.066C8.669 4.07 9.349 4.158 9.989 4.336C11.509 3.301 12.179 3.516 12.179 3.516C12.609 4.618 12.339 5.431 12.259 5.633C12.769 6.193 13.079 6.907 13.079 7.78C13.079 10.853 11.209 11.53 9.429 11.727C9.709 11.967 9.969 12.457 9.969 13.207C9.969 14.277 9.959 15.137 9.959 15.397C9.959 15.607 10.099 15.857 10.509 15.777C13.71 14.728 16 11.728 16 8.198C16 3.78 12.418 0.198 8 0.198Z" fill="#A6A59F" />
+              </svg>
+            </div>
+            <div className="shrink-0 size-10 content-center items-center flex justify-center rounded-sm">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M15.665 4.124C15.481 3.431 14.942 2.889 14.251 2.7C13.003 2.363 8 2.363 8 2.363C8 2.363 2.997 2.363 1.749 2.7C1.058 2.889 0.519 3.431 0.335 4.124C0 5.38 0 8 0 8C0 8 0 10.62 0.335 11.876C0.519 12.568 1.058 13.111 1.749 13.3C2.997 13.636 8 13.636 8 13.636C8 13.636 13.003 13.636 14.251 13.3C14.943 13.111 15.482 12.568 15.666 11.876C16 10.62 16 8 16 8C16 8 16 5.38 15.665 4.124ZM6.363 10.378V5.621L10.545 8L6.363 10.378Z" fill="#A6A59F" />
+              </svg>
             </div>
           </div>
         </div>
