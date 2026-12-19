@@ -1,14 +1,14 @@
 export default function Home() {
   return (
-    <div className="[font-synthesis:none] wrap-anywhere flex flex-col items-start bg-[#FAFAFA] antialiased text-xs/4">
-      <div className="w-full">
-        <div className="content-center items-center h-min flex flex-col w-full px-6 relative bg-[#FAFAFA]">
-          <div className="h-18 w-full absolute [border-bottom-width:0.8px] border-b-solid border-b-[#A8A8A833] inset-0" />
+    <div id="top" className="[font-synthesis:none] wrap-anywhere flex flex-col items-start bg-[#FAFAFA] antialiased text-xs/4">
+      <header className="w-full sticky top-0 z-50 bg-[#FAFAFA]/95 backdrop-blur-sm">
+        <div className="content-center items-center h-min flex flex-col w-full px-6 relative">
+          <div className="h-18 w-full absolute [border-bottom-width:0.8px] border-b-solid border-b-[#A8A8A833] inset-0 pointer-events-none" />
           <div className="content-center items-center h-min flex flex-col shrink-0 w-full relative">
             <div className="content-center items-center h-min flex shrink-0 w-full max-w-325 py-4 px-8 gap-8">
               <div className="content-center items-center flex shrink-0 gap-4 size-min">
                 <div className="content-center items-center self-stretch flex shrink-0 w-min gap-3">
-                  <div className="shrink-0">
+                  <a href="#top" className="shrink-0 group">
                     <div className="content-center items-center flex justify-center gap-2.5 size-min">
                       <svg width="24" height="26" viewBox="0 0 32 34" fill="none" aria-hidden="true" className="shrink-0">
                         <path d="M10 10L16 3L22 10" stroke="#CCCCCC" strokeWidth="2.8" strokeLinecap="square" strokeLinejoin="miter" />
@@ -19,80 +19,67 @@ export default function Home() {
                         AAROHAN
                       </span>
                     </div>
-                  </div>
+                  </a>
                 </div>
               </div>
-              <div className="shrink-0 justify-items-start content-center">
-                <div className="content-center items-center h-min flex w-lg gap-2.5">
-                  <div>
-                    <div className="content-center items-center flex py-1 px-2.5 rounded-md gap-2.5 size-min">
-                      <div className="flex flex-col shrink-0">
-                        <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
-                          Vision
-                        </div>
+              <nav aria-label="Primary navigation" className="shrink-0 justify-items-start content-center">
+                <div className="content-center items-center h-min flex gap-2.5">
+                  <a href="#vision" className="content-center items-center flex py-1.5 px-2.5 rounded-md gap-2.5 size-min hover:bg-[#0E0B0A0D] transition-colors">
+                    <div className="flex flex-col shrink-0">
+                      <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
+                        Vision
                       </div>
                     </div>
-                  </div>
-                  <div>
-                    <div className="content-center items-center flex py-1 px-2.5 rounded-md gap-2.5 size-min">
-                      <div className="flex flex-col shrink-0">
-                        <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
-                          Platform
-                        </div>
+                  </a>
+                  <a href="#platform" className="content-center items-center flex py-1.5 px-2.5 rounded-md gap-2.5 size-min hover:bg-[#0E0B0A0D] transition-colors">
+                    <div className="flex flex-col shrink-0">
+                      <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
+                        Platform
                       </div>
                     </div>
-                  </div>
-                  <div>
-                    <div className="content-center items-center flex py-1 px-2.5 rounded-md gap-2.5 size-min">
-                      <div className="flex flex-col shrink-0">
-                        <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
-                          Helm App
-                        </div>
+                  </a>
+                  <a href="#helm" className="content-center items-center flex py-1.5 px-2.5 rounded-md gap-2.5 size-min hover:bg-[#0E0B0A0D] transition-colors">
+                    <div className="flex flex-col shrink-0">
+                      <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
+                        Helm App
                       </div>
                     </div>
-                  </div>
-                  <div>
-                    <div className="content-center items-center flex py-1 px-2.5 rounded-md gap-2.5 size-min">
-                      <div className="flex flex-col shrink-0">
-                        <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
-                          Evidence
-                        </div>
+                  </a>
+                  <a href="#evidence" className="content-center items-center flex py-1.5 px-2.5 rounded-md gap-2.5 size-min hover:bg-[#0E0B0A0D] transition-colors">
+                    <div className="flex flex-col shrink-0">
+                      <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
+                        Evidence
                       </div>
                     </div>
-                  </div>
+                  </a>
                 </div>
-              </div>
+              </nav>
               <div className="content-center items-center h-min flex flex-wrap gap-3 flex-1 justify-end">
                 <div className="flex shrink-0 size-min">
-                  <div className="shrink-0">
-                    <div className="content-center items-center h-min flex w-41.5 justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px]">
-                      <div className="h-45 shrink-0 absolute top-[calc(50%-90px)] -inset-x-1.75">
+                  <a href="#pilot" className="shrink-0 group">
+                    <div className="content-center items-center h-min flex min-w-41.5 justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px]">
+                      <div className="h-45 shrink-0 absolute top-[calc(50%-90px)] -inset-x-1.75 pointer-events-none">
                         <div className="overflow-clip relative size-full">
                           <div className="aspect-[auto_360/360] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/0BHATG8FTEF4CB6CNXXGKNDRA0.png)' }} />
                         </div>
                       </div>
-                      <div className="content-center items-center h-min flex basis-0 grow shrink-0 w-px justify-center py-2 px-5.25 rounded-sm overflow-clip gap-1 relative bg-[#FF5F1F]">
+                      <div className="content-center items-center h-min flex grow shrink-0 justify-center py-2 px-5 rounded-sm overflow-clip gap-1 relative bg-[#FF5F1F] group-hover:bg-[#E85216] transition-colors">
                         <div className="content-center items-center flex flex-col shrink-0 justify-center overflow-clip min-w-0 relative size-min">
                           <div className="flex flex-col shrink-0">
                             <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#FAFAFA] text-sm/5">
                               Join Club Pilot
                             </div>
                           </div>
-                          <div className="-bottom-4.5 flex flex-col shrink-0 left-0 absolute">
-                            <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre wrap-normal text-[#0E0B0A] text-sm/5">
-                              Start for Free
-                            </div>
-                          </div>
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </a>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      </header>
       <div className="content-center items-center h-min flex w-full justify-center px-6 overflow-clip gap-6 bg-[#FAFAFA]">
         <div className="h-min flex basis-0 flex-col grow shrink-0 w-px justify-center max-w-325 pt-49 overflow-clip gap-15.5">
           <div className="h-min flex flex-col shrink-0 w-full justify-center max-w-184 px-8 gap-8">
@@ -128,20 +115,20 @@ export default function Home() {
               </div>
             </div>
             <div className="content-center items-center h-min flex shrink-0 w-full gap-3">
-              <div className="shrink-0">
-                <div className="content-center items-center flex justify-center py-2.5 px-4 rounded-md gap-2 relative [box-shadow:#00000014_0px_1px_2px] bg-[#F5F5F5] size-min">
+              <a href="#evidence" className="shrink-0 group">
+                <div className="content-center items-center flex justify-center py-2.5 px-4 rounded-md gap-2 relative [box-shadow:#00000014_0px_1px_2px] bg-[#F5F5F5] group-hover:bg-[#EAEAEA] transition-colors size-min">
                   <div className="content-center items-center flex flex-col shrink-0 justify-center overflow-clip min-w-0 size-min">
                     <div className="flex flex-col shrink-0">
                       <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-[#0E0B0A] text-sm/5">
-                        Read Evidence â†’
+                        Read Evidence →
                       </div>
                     </div>
                   </div>
                 </div>
-              </div>
-              <div className="shrink-0">
+              </a>
+              <a href="#pilot" className="shrink-0 group">
                 <div className="content-center items-center h-min flex w-41.5 justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px]">
-                  <div className="content-center items-center h-min flex basis-0 grow shrink-0 w-px justify-center py-2 px-5.25 rounded-sm overflow-clip gap-2 bg-[#FF5F1F]">
+                  <div className="content-center items-center h-min flex basis-0 grow shrink-0 w-px justify-center py-2 px-5.25 rounded-sm overflow-clip gap-2 bg-[#FF5F1F] group-hover:bg-[#E85216] transition-colors">
                     <div className="content-center items-center flex flex-col shrink-0 justify-center overflow-clip min-w-0 size-min">
                       <div className="flex flex-col shrink-0">
                         <div className="font-['Geist_Mono',monospace] font-features-['blwf','cv03','cv04','cv09','cv11'] uppercase whitespace-pre text-white text-sm/5">
@@ -156,9 +143,9 @@ export default function Home() {
                       </svg>
                     </div>
                   </div>
-                  <div className="h-10 w-41.5 absolute rounded-md [border-width:0.8px] border-solid border-[#FF5F1F] inset-0" />
+                  <div className="h-10 w-41.5 absolute rounded-md [border-width:0.8px] border-solid border-[#FF5F1F] inset-0 pointer-events-none" />
                 </div>
-              </div>
+              </a>
             </div>
           </div>
           <div className="content-center items-center h-min flex flex-col shrink-0 w-full justify-center p-14 overflow-clip gap-6 relative">
@@ -179,7 +166,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="content-center items-center h-min flex flex-col w-full justify-center pb-20 overflow-clip gap-19.5 bg-[#FAFAFA]">
+      <div id="vision" className="scroll-mt-20 content-center items-center h-min flex flex-col w-full justify-center pb-20 overflow-clip gap-19.5 bg-[#FAFAFA]">
         <div className="h-min flex flex-col w-full justify-center max-w-325 pt-33 overflow-clip gap-15.5 shrink-0">
           <div className="flex flex-col w-288.25 justify-center px-8 overflow-clip gap-4">
             <div className="shrink-0">
@@ -208,7 +195,7 @@ export default function Home() {
             </div>
             <div className="flex flex-col shrink-0 w-full">
               <div className="font-['Helvetica_Neue_Regular','Helvetica_Neue_Regular_Placeholder',sans-serif] font-features-['blwf','cv03','cv04','cv09','cv11'] [letter-spacing:-0.88px] text-[#0E0B0A] text-[44px]/[50.6px]">
-                Aarohan connects what a coach intended, what an athlete did, how their body responded, and what should change nextâ€”uniting club timing, vision, surface EMG wearables, and coach-approved AI.
+                Aarohan connects what a coach intended, what an athlete did, how their body responded, and what should change next—uniting club timing, vision, surface EMG wearables, and coach-approved AI.
               </div>
             </div>
           </div>
@@ -233,7 +220,7 @@ export default function Home() {
               <div className="h-min flex flex-col shrink-0 w-full max-w-60 pt-10">
                 <div className="flex flex-col shrink-0 w-full">
                   <div className="font-['Mona_Sans',sans-serif] [font-variation-settings:'wght'_400] [letter-spacing:-0.102px] text-[#5C5C57] text-[17px]/[27.2px]">
-                    HYROX results archived in 2025â€“26, up from 301,818 the season prior.
+                    HYROX results archived in 2025–26, up from 301,818 the season prior.
                   </div>
                 </div>
               </div>
@@ -281,7 +268,7 @@ export default function Home() {
               <div className="h-min flex flex-col shrink-0 w-full max-w-60 pt-10">
                 <div className="flex flex-col shrink-0 w-full">
                   <div className="font-['Mona_Sans',sans-serif] [font-variation-settings:'wght'_400] [letter-spacing:-0.102px] text-[#5C5C57] text-[17px]/[27.2px]">
-                    Hardware required to startâ€”Helm runs independently alongside the wearable pilot.
+                    Hardware required to start—Helm runs independently alongside the wearable pilot.
                   </div>
                 </div>
               </div>
@@ -467,7 +454,7 @@ export default function Home() {
                     </div>
                     <div className="flex basis-0 flex-col grow shrink-0 w-px justify-center">
                       <div className="font-['Geist',sans-serif] wrap-anywhere text-[#6B6B66] text-[11px]/[15.4px]">
-                        Lock launch date â€” May 12th
+                        Lock launch date — May 12th
                       </div>
                     </div>
                     <div className="flex flex-col shrink-0 justify-center">
@@ -536,7 +523,7 @@ export default function Home() {
                       <div className="flex flex-col pt-[2.5px] pb-[2.89px] rounded-sm px-2 bg-[#FF3B0026] size-min">
                         <div className="flex flex-col shrink-0 justify-center">
                           <div className="font-['Geist_Mono',monospace] tracking-[0.54px] whitespace-pre text-[#FF3B00] text-[9px]/[14.4px]">
-                            Â±12% BAND
+                            ±12% BAND
                           </div>
                         </div>
                       </div>
@@ -553,7 +540,7 @@ export default function Home() {
                 </div>
                 <div className="flex flex-col shrink-0 w-full justify-center">
                   <div className="font-['Geist',sans-serif] font-light [letter-spacing:-0.18px] text-[#6B6B66] text-base/[22.4px]">
-                    Travel, soreness, and early leg fatigue explain what raw splits missâ€”until now, none of it lived in one system.
+                    Travel, soreness, and early leg fatigue explain what raw splits miss—until now, none of it lived in one system.
                   </div>
                 </div>
               </div>
@@ -564,7 +551,7 @@ export default function Home() {
                   <div className="content-center items-center h-min flex shrink-0 w-full justify-center gap-2.5">
                     <div className="flex basis-0 flex-col grow shrink-0 w-px justify-center">
                       <div className="font-['Geist_Mono',monospace] tracking-[1.1px] capitalize text-[#6B6B66] text-[11px]/[17.6px]">
-                        PAIRED WORKOUT â€¢ ROUNDS 1â€“4
+                        PAIRED WORKOUT • ROUNDS 1–4
                       </div>
                     </div>
                     <div className="shrink-0">
@@ -586,7 +573,7 @@ export default function Home() {
                           </div>
                         </div>
                         <div className="font-['Geist',sans-serif] wrap-anywhere h-[15.4px] w-[3.4375px] left-0 absolute right-[298.562px] text-[#6B6B66] text-[11px]/[15.4px] inset-y-0">
-                          â€¢
+                          •
                         </div>
                       </div>
                       <div className="relative">
@@ -596,7 +583,7 @@ export default function Home() {
                           </div>
                         </div>
                         <div className="font-['Geist',sans-serif] wrap-anywhere h-[15.4px] w-[3.4375px] left-0 absolute right-[298.562px] text-[#6B6B66] text-[11px]/[15.4px] inset-y-0">
-                          â€¢
+                          •
                         </div>
                       </div>
                       <div className="relative">
@@ -606,7 +593,7 @@ export default function Home() {
                           </div>
                         </div>
                         <div className="font-['Geist',sans-serif] wrap-anywhere h-[15.4px] w-[3.4375px] left-0 absolute right-[298.562px] text-[#6B6B66] text-[11px]/[15.4px] inset-y-0">
-                          â€¢
+                          •
                         </div>
                       </div>
                     </div>
@@ -648,7 +635,7 @@ export default function Home() {
                       <div className="flex flex-col pt-[2.5px] pb-[2.89px] rounded-sm px-2 bg-[#22C55E1F] size-min">
                         <div className="flex flex-col shrink-0 justify-center">
                           <div className="font-['Geist_Mono',monospace] tracking-[0.54px] whitespace-pre text-[#16A34A] text-[9px]/[14.4px]">
-                            0 RESTS â€¢ CONTINUOUS
+                            0 RESTS • CONTINUOUS
                           </div>
                         </div>
                       </div>
@@ -679,7 +666,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="content-center items-center h-min flex flex-col w-full py-32 overflow-clip bg-[#FAFAFA]">
+      <div id="platform" className="scroll-mt-20 content-center items-center h-min flex flex-col w-full py-32 overflow-clip bg-[#FAFAFA]">
         <div className="content-center items-center h-min flex flex-col shrink-0 w-[94%] max-w-336 gap-16">
           <div className="content-center items-center h-min flex flex-col shrink-0 w-full max-w-4xl gap-6">
             <div className="flex flex-col shrink-0 w-full">
@@ -873,7 +860,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="content-center items-center h-min flex flex-col w-full justify-center pb-35 overflow-clip gap-19.5 bg-[#0E0B0A]">
+      <div id="helm" className="scroll-mt-20 content-center items-center h-min flex flex-col w-full justify-center pb-35 overflow-clip gap-19.5 bg-[#0E0B0A]">
         <div className="content-center items-center h-min flex flex-col shrink-0 w-full justify-center pt-33 overflow-clip gap-15.5 px-6">
           <div className="content-center items-center h-min flex flex-col shrink-0 w-full justify-center max-w-325 px-8 overflow-clip gap-4">
             <div className="shrink-0">
@@ -1255,10 +1242,10 @@ export default function Home() {
                   <div className="grid grid-cols-[minmax(0px,0.85fr)_minmax(0px,1.15fr)] gap-14">
                     <div className="flex flex-col col-start-1 row-start-1 justify-between min-w-0 gap-6">
                       <div className="font-['Helvetica_Neue_Regular','Helvetica_Neue_Regular_Placeholder',sans-serif] [letter-spacing:-0.32px] text-white text-[32px]/10">
-                        Know who got no rest, and how oftenâ€”during a busy class.
+                        Know who got no rest, and how often—during a busy class.
                       </div>
                       <div className="font-['Inter',sans-serif] [letter-spacing:-0.32px] text-white text-base/6">
-                        Helm captures splits, effort, and rest with minimal coach work, then highlights paired athletes whose session diverged from the plan. The coach decides whether to change the pairingâ€”independently of the hardware pilot.
+                        Helm captures splits, effort, and rest with minimal coach work, then highlights paired athletes whose session diverged from the plan. The coach decides whether to change the pairing—independently of the hardware pilot.
                       </div>
                     </div>
                     <div className="w-full isolate [justify-self:end] max-w-152.5 min-h-126 min-w-0 order-2 rounded-2xl overflow-clip relative">
@@ -1273,7 +1260,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="content-center items-center h-min flex flex-col w-full justify-center overflow-clip bg-[#FAFAFA]">
+      <div id="evidence" className="scroll-mt-20 content-center items-center h-min flex flex-col w-full justify-center overflow-clip bg-[#FAFAFA]">
         <div className="content-center items-center h-min flex flex-col shrink-0 w-full justify-center py-25 px-6 gap-4 relative">
           <div className="shrink-0 absolute inset-0">
             <div className="relative size-full">
@@ -1318,7 +1305,7 @@ export default function Home() {
           </div>
         </div>
       </div>
-      <div className="[font-synthesis:none] wrap-anywhere content-center items-center h-min flex flex-col shrink-0 w-full order-1003 overflow-clip bg-[#111110] antialiased text-xs/4">
+      <footer id="pilot" className="scroll-mt-20 [font-synthesis:none] wrap-anywhere content-center items-center h-min flex flex-col shrink-0 w-full order-1003 overflow-clip bg-[#111110] antialiased text-xs/4">
         <div className="h-min grid shrink-0 auto-rows-min grid-cols-[repeat(12,minmax(50px,1fr))] grid-rows-[repeat(1,min-content)] w-[94%] justify-center max-w-336 pt-20 pb-12 gap-x-8 gap-y-14">
           <div className="[align-self:start] h-min flex flex-col col-start-[span_5] w-full [justify-self:start]">
             <div className="h-6 shrink-0 flex items-center gap-2.5">
@@ -1634,7 +1621,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </div>
+      </footer>
     </div>
   );
 }

@@ -4,6 +4,10 @@
   font-feature-settings: --value([*]);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html,
 body {
   margin: 0;
