@@ -60,7 +60,7 @@ export default function Home() {
                     <div className="content-center items-center h-min flex min-w-41.5 justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px]">
                       <div className="h-45 shrink-0 absolute top-[calc(50%-90px)] -inset-x-1.75 pointer-events-none">
                         <div className="overflow-clip relative size-full">
-                          <div className="aspect-[auto_360/360] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/0BHATG8FTEF4CB6CNXXGKNDRA0.png)' }} />
+                          <div className="aspect-[auto_360/360] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/cta-glow.png)' }} />
                         </div>
                       </div>
                       <div className="content-center items-center h-min flex grow shrink-0 justify-center py-2 px-5 rounded-sm overflow-clip gap-1 relative bg-[#FF5F1F] group-hover:bg-[#E85216] transition-colors">
@@ -88,14 +88,14 @@ export default function Home() {
                 <div className="content-center items-center flex justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px] size-min">
                   <div className="shrink-0 absolute -inset-5">
                     <div className="overflow-clip relative size-full">
-                      <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/7B68GM1DVYSQ6D6EH951ZMCNCM.png)' }} />
+                      <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/badge-border.png)' }} />
                     </div>
                   </div>
                   <div className="content-center items-center flex flex-col shrink-0 justify-center gap-6 relative size-min">
                     <div className="content-center items-center flex shrink-0 justify-center pr-2 pl-1 rounded-sm overflow-clip min-h-0 gap-1 py-1 size-min" style={{ backgroundImage: 'linear-gradient(in oklab 180deg, #FCFCFE 0%, #F2F2F2 100%)' }}>
                       <div className="aspect-square shrink-0 w-4.5 relative">
                         <div className="absolute inset-0">
-                          <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/4DPSQQHY92HFAFBZQQM20MNWXW.avif)' }} />
+                          <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(/images/badge-icon.avif)' }} />
                         </div>
                       </div>
                       <div className="flex flex-col shrink-0">
@@ -152,7 +152,7 @@ export default function Home() {
             <div className="shrink-0 absolute overflow-clip inset-0">
               <div className="left-0 top-0 absolute size-full">
                 <div className="overflow-clip relative bg-[#F0F0F0] size-full">
-                  <div className="aspect-[auto_1625/877] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/277TCK0CZACNEDY5KH135Y5ZAM.png)' }} />
+                  <div className="aspect-[auto_1625/877] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/hero-showcase-bg.png)' }} />
                 </div>
               </div>
             </div>
@@ -173,14 +173,14 @@ export default function Home() {
               <div className="content-center items-center flex justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px] size-min">
                 <div className="shrink-0 absolute -inset-5">
                   <div className="overflow-clip relative size-full">
-                    <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/7B68GM1DVYSQ6D6EH951ZMCNCM.png)' }} />
+                    <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/badge-border.png)' }} />
                   </div>
                 </div>
                 <div className="content-center items-center flex flex-col shrink-0 justify-center gap-6 relative size-min">
                   <div className="content-center items-center flex shrink-0 justify-center pr-2 pl-1 rounded-sm overflow-clip min-h-0 gap-1 py-1 size-min" style={{ backgroundImage: 'linear-gradient(in oklab 180deg, #FCFCFE 0%, #F2F2F2 100%)' }}>
                     <div className="aspect-square shrink-0 w-4.5 relative">
                       <div className="absolute inset-0">
-                        <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/4DPSQQHY92HFAFBZQQM20MNWXW.avif)' }} />
+                        <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(/images/badge-icon.avif)' }} />
                       </div>
                     </div>
                     <div className="flex flex-col shrink-0">
@@ -205,7 +205,7 @@ export default function Home() {
         <div className="content-center items-center h-min flex flex-col shrink-0 w-[94%] max-w-336 p-3 overflow-clip relative">
           <div className="shrink-0 absolute inset-0">
             <div className="overflow-clip relative size-full" style={{ backgroundImage: 'linear-gradient(in oklab 120deg, #FF6A2A 0%, #FFC6A4 55%, #FF7A3D 100%)' }}>
-              <div className="aspect-[auto_672/140] [image-rendering:pixelated] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/4HJKDWC98R1XN4J33KFREK19V2.png)' }} />
+              <div className="aspect-[auto_672/140] [image-rendering:pixelated] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/metrics-dither.png)' }} />
             </div>
           </div>
           <div className="h-min grid shrink-0 auto-rows-[minmax(0px,1fr)] grid-cols-[repeat(4,minmax(50px,1fr))] grid-rows-[repeat(1,minmax(0px,1fr))] w-full justify-center max-w-336 gap-3 relative">
@@ -296,7 +296,7 @@ export default function Home() {
                 <div className="content-center items-center h-min flex shrink-0 w-full justify-center gap-2.5">
                   <div className="content-center items-center flex shrink-0 justify-center rounded-[14px] relative size-7">
                     <div className="absolute rounded-[14px] inset-0">
-                      <div className="aspect-[auto_1500/2143] rounded-[14px] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/3N885K1EE6NWTBT2MKV20TWNZW.webp)' }} />
+                      <div className="aspect-[auto_1500/2143] rounded-[14px] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(/images/avatar-alex.webp)' }} />
                     </div>
                   </div>
                   <div className="h-min flex basis-0 flex-col grow shrink-0 w-px gap-2">
@@ -810,7 +810,7 @@ export default function Home() {
           <div className="content-center items-center [align-self:start] h-138.5 flex flex-col col-start-[span_7] w-full justify-center [justify-self:start] p-12 overflow-clip relative">
             <div className="shrink-0 left-0 absolute top-0 size-full">
               <div className="overflow-clip relative size-full" style={{ backgroundImage: 'linear-gradient(in oklab 120deg, #FF6A2A 0%, #FFC6A4 55%, #FF7A3D 100%)' }}>
-                <div className="aspect-[auto_386/297] [image-rendering:pixelated] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/6X2KSNM0B8AWQ7BV7BE9CW0KY6.png)' }} />
+                <div className="aspect-[auto_386/297] [image-rendering:pixelated] overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/forecast-dither.png)' }} />
               </div>
             </div>
           </div>
@@ -867,14 +867,14 @@ export default function Home() {
               <div className="content-center items-center flex justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px] size-min">
                 <div className="shrink-0 absolute -inset-5">
                   <div className="overflow-clip relative size-full">
-                    <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/7B68GM1DVYSQ6D6EH951ZMCNCM.png)' }} />
+                    <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/badge-border.png)' }} />
                   </div>
                 </div>
                 <div className="content-center items-center flex flex-col shrink-0 justify-center gap-6 relative size-min">
                   <div className="content-center items-center flex shrink-0 justify-center pr-2 pl-1 rounded-sm overflow-clip min-h-0 gap-1 py-1 bg-[#0E0B0A] size-min" style={{ backgroundImage: 'linear-gradient(#0E0B0A)' }}>
                     <div className="aspect-square shrink-0 w-4.5 relative">
                       <div className="absolute inset-0">
-                        <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/4DPSQQHY92HFAFBZQQM20MNWXW.avif)' }} />
+                        <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(/images/badge-icon.avif)' }} />
                       </div>
                     </div>
                     <div className="flex flex-col shrink-0">
@@ -1250,7 +1250,7 @@ export default function Home() {
                     </div>
                     <div className="w-full isolate [justify-self:end] max-w-152.5 min-h-126 min-w-0 order-2 rounded-2xl overflow-clip relative">
                       <div className="absolute inset-0">
-                        <div className="overflow-clip absolute bg-cover bg-position-[50%] size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/1FTBAP0GSPH4T0E2PDK3XGX89C.avif)' }} />
+                        <div className="overflow-clip absolute bg-cover bg-position-[50%] size-full inset-0" style={{ backgroundImage: 'url(/images/helm-class.avif)' }} />
                       </div>
                     </div>
                   </div>
@@ -1276,14 +1276,14 @@ export default function Home() {
                 <div className="content-center items-center flex justify-center p-0.5 rounded-md overflow-clip relative [box-shadow:#0000001A_0px_2px_4px,#00000014_0px_1px_2px_-1px] size-min">
                   <div className="shrink-0 absolute -inset-5">
                     <div className="overflow-clip relative size-full">
-                      <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/7B68GM1DVYSQ6D6EH951ZMCNCM.png)' }} />
+                      <div className="overflow-clip absolute bg-size-[100%_100%] bg-position-[50%] bg-no-repeat size-full inset-0" style={{ backgroundImage: 'url(/images/badge-border.png)' }} />
                     </div>
                   </div>
                   <div className="content-center items-center flex flex-col shrink-0 justify-center gap-6 relative size-min">
                     <div className="content-center items-center flex shrink-0 justify-center pr-2 pl-1 rounded-sm overflow-clip min-h-0 gap-1 py-1 size-min" style={{ backgroundImage: 'linear-gradient(in oklab 180deg, #FCFCFE 0%, #F2F2F2 100%)' }}>
                       <div className="aspect-square shrink-0 w-4.5 relative">
                         <div className="absolute inset-0">
-                          <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(https://app.paper.design/file-assets/01MA6YPS0FA1AWR64MHWSZF8PW/4DPSQQHY92HFAFBZQQM20MNWXW.avif)' }} />
+                          <div className="aspect-[auto_2000/2000] overflow-clip bg-cover bg-position-[50%] size-full" style={{ backgroundImage: 'url(/images/badge-icon.avif)' }} />
                         </div>
                       </div>
                       <div className="flex flex-col shrink-0">
