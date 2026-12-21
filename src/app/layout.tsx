@@ -1,10 +1,32 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#FAFAFA",
+};
 
 export const metadata: Metadata = {
   title: "Aarohan — Help every individual achieve their highest physical potential",
   description:
     "Aarohan connects what a coach intended, what an athlete did, how their body responded, and what should change next—uniting club timing, computer vision, surface EMG wearables, and coach-approved AI.",
+  openGraph: {
+    title: "Aarohan — AI for Health & Coaching Intelligence",
+    description:
+      "Connecting what a coach intended, what an athlete did, and how their body responded—starting with HYROX clubs.",
+    type: "website",
+    siteName: "Aarohan",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Aarohan — Help every individual achieve their highest physical potential",
+    description:
+      "Connecting what a coach intended, what an athlete did, and how their body responded—starting with HYROX clubs.",
+  },
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
@@ -26,7 +48,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="bg-[#FAFAFA] text-[#0E0B0A] antialiased selection:bg-[#FF5F1F] selection:text-white">
+      <body className="bg-[#FAFAFA] text-[#0E0B0A] antialiased selection:bg-[#0E0B0A] selection:text-white">
         {children}
       </body>
     </html>

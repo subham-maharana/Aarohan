@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: "Geist", "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Mona Sans", "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-inter: "Inter", "Geist", system-ui, sans-serif;
+
+  --color-accent: #0e0b0a;
+  --color-accent-hover: #24201e;
+  --color-surface: #fafafa;
+  --color-surface-warm: #fafaf8;
+  --color-ink: #0e0b0a;
+  --color-ink-soft: #111110;
+  --color-muted: #5c5c57;
+  --color-muted-light: #6b6b66;
+}
+
 @utility font-features-* {
   font-feature-settings: --value([*]);
 }
@@ -12,8 +28,19 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background-color: #FAFAFA;
-  color: #0E0B0A;
+  background-color: #fafafa;
+  color: #0e0b0a;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.ruler-ticks {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.25) 0px,
+    rgba(255, 255, 255, 0.25) 1px,
+    transparent 1px,
+    transparent 12px
+  );
 }
