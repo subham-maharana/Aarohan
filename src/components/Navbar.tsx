@@ -9,14 +9,14 @@ const NAV_LINKS = [
   { label: "Vision", href: "#vision" },
   { label: "Platform", href: "#platform" },
   { label: "Helm App", href: "#helm" },
-  { label: "Evidence", href: "#evidence" },
+  { label: "Why Now", href: "#evidence" },
 ];
 
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#FAFAFA]/95 backdrop-blur-sm border-b border-[#A8A8A833]">
+    <header className="relative z-40 w-full bg-[#FAFAFA] border-b border-[#A8A8A833]">
       <div className="mx-auto flex w-full max-w-[1300px] items-center justify-between gap-6 px-4 sm:px-6 lg:px-8 py-3.5 sm:py-4">
         <a
           href="#top"

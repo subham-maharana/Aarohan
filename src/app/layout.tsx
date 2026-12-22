@@ -44,8 +44,15 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Mona+Sans:wght@400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400;500&display=swap"
           rel="stylesheet"
+        />
+        <link
+          rel="preload"
+          as="image"
+          href="/images/helm-dashboard.webp"
+          type="image/webp"
+          fetchPriority="high"
         />
       </head>
       <body className="bg-[#FAFAFA] text-[#0E0B0A] antialiased selection:bg-[#0E0B0A] selection:text-white">

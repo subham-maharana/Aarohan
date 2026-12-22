@@ -20,17 +20,16 @@ export function SectionBadge({
         className="absolute inset-0 size-full"
       />
       <div
-        className={`relative z-10 inline-flex items-center gap-1.5 py-1 pl-1 pr-2.5 rounded-[4px] ${
+        className={`relative z-10 inline-flex items-center gap-1.5 py-1 pl-1.5 pr-2.5 rounded-[4px] ${
           isDark
             ? "bg-[#0E0B0A]"
             : "bg-gradient-to-b from-[#FCFCFE] to-[#F2F2F2]"
         }`}
       >
-        <img
-          src="/images/badge-icon.avif"
-          alt=""
-          aria-hidden="true"
-          className="size-4.5 rounded-[2px] object-cover shrink-0 grayscale"
+        <LiquidMetalBg
+          variant="diamond"
+          speed={1.0}
+          className="size-[16px] shrink-0"
         />
         <span
           className={`font-mono font-medium uppercase whitespace-nowrap text-xs leading-4 tracking-[0.02em] ${

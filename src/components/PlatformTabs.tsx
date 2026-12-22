@@ -6,24 +6,24 @@ const STEPS = [
     title: "See fatigue before pace drops.",
     description:
       "Computer vision tracks cadence and range of motion. Our proposed wearable pairs surface EMG with an IMU beyond the camera's view.",
-    metricLabel: "sEMG + 6-Axis IMU",
-    metricSub: "Cadence, ROM & muscle-activity drift",
+    image: "/images/platform-01-sensing.webp",
+    alt: "Biomechanical leg motion and muscle signal sensing illustration",
   },
   {
     code: "02 · INDIVIDUAL MODEL",
     title: "Learn how each body responds.",
     description:
       "Combines training history, sleep, and cardiovascular signals with athlete feedback on effort, soreness, fuelling, and travel.",
-    metricLabel: "±12% Confidence Band",
-    metricSub: "Missing signals stay visible as uncertainty",
+    image: "/images/platform-02-model.webp",
+    alt: "Glass human torso with glowing heart and orbiting AI signal spheres",
   },
   {
     code: "03 · AGENTIC COACHING AI",
     title: "Coach-reviewed decisions.",
     description:
       "Flags unexpected shifts, asks the athlete for context, suggests an adjustment for coach approval, and checks the outcome next session.",
-    metricLabel: "100% Coach Gate",
-    metricSub: "Observe → ask context → suggest → verify",
+    image: "/images/platform-03-coaching.webp",
+    alt: "Glass running athlete silhouette with illuminated joint sensors in motion",
   },
 ];
 
@@ -42,11 +42,10 @@ export function PlatformTabs() {
         </div>
         <p
           data-animate="fade-up"
-          className="font-sans font-light text-base sm:text-lg leading-[1.45] tracking-[-0.01em] text-[#6B6B66] lg:text-right max-w-sm"
+          className="font-sans font-normal text-base sm:text-lg leading-[1.45] tracking-[-0.01em] text-[#6B6B66] lg:text-right max-w-[380px] text-pretty"
         >
-          Missing data stays visible as explicit uncertainty—
-          <br className="hidden sm:inline" />
-          never hidden behind false precision.
+          Missing data stays visible as explicit uncertainty—never hidden behind
+          false precision.
         </p>
       </div>
 
@@ -62,32 +61,28 @@ export function PlatformTabs() {
               className="flex flex-col gap-6 sm:gap-8 p-6 sm:p-8 bg-white"
             >
               <div className="flex flex-col gap-3">
-                <span className="font-inter font-medium text-sm leading-5.5 text-[#0E0B0A]">
+                <span className="font-sans font-medium text-sm leading-5.5 text-[#0E0B0A]">
                   {step.code}
                 </span>
-                <div
-                  className="relative aspect-[1.34444/1] w-full overflow-hidden bg-[#F5F5F6] flex items-end p-5"
-                  style={{
-                    backgroundImage:
-                      "linear-gradient(125deg, #F5F5F6 0%, #E7E7EA 52%, #F4F4F6 100%)",
-                  }}
-                >
-                  <div className="relative z-10 w-full rounded-lg border border-[#0E0B0A14] bg-white/90 backdrop-blur-sm px-4 py-3 shadow-[0_2px_10px_rgba(0,0,0,0.04)]">
-                    <div className="font-mono text-xs font-medium text-[#0E0B0A] tracking-[0.02em]">
-                      {step.metricLabel}
-                    </div>
-                    <div className="font-sans text-xs text-[#6B6B66] mt-0.5">
-                      {step.metricSub}
-                    </div>
-                  </div>
+                <div className="group aspect-[1.34444/1] w-full overflow-hidden bg-[#000000] p-6 sm:p-8 flex items-center justify-center">
+                  <img
+                    data-animate="platform-media"
+                    src={step.image}
+                    alt={step.alt}
+                    width={800}
+                    height={595}
+                    loading="lazy"
+                    decoding="async"
+                    className="size-full object-contain will-change-transform transition-transform duration-500 ease-out group-hover:scale-105"
+                  />
                 </div>
               </div>
 
               <div className="flex flex-col gap-1">
-                <h3 className="font-inter font-medium text-lg leading-6.5 tracking-[-0.025em] text-[#0E0B0A]">
+                <h3 className="font-sans font-medium text-lg leading-6.5 tracking-[-0.025em] text-[#0E0B0A]">
                   {step.title}
                 </h3>
-                <p className="font-inter text-sm leading-5.5 text-[#0E0B0AA8]">
+                <p className="font-sans text-sm leading-5.5 text-[#0E0B0AA8]">
                   {step.description}
                 </p>
               </div>

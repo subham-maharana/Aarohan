@@ -1,10 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: "Geist", "Inter", system-ui, -apple-system, sans-serif;
-  --font-display: "Mona Sans", "Geist", system-ui, -apple-system, sans-serif;
+  --font-sans: "Geist", system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
-  --font-inter: "Inter", "Geist", system-ui, sans-serif;
 
   --color-accent: #0e0b0a;
   --color-accent-hover: #24201e;
@@ -43,4 +41,70 @@ body {
     transparent 1px,
     transparent 12px
   );
+}
+
+@keyframes tab-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-tab-in {
+  animation: tab-fade-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes rail-pulse-down {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+@keyframes rail-pulse-up {
+  0% {
+    transform: translateY(100vh);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.rail-pulse-down {
+  animation: rail-pulse-down 9s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.rail-pulse-up {
+  animation: rail-pulse-up 11s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-scroll 26s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-tab-in,
+  .rail-pulse-down,
+  .rail-pulse-up,
+  .marquee-track {
+    animation: none;
+  }
 }

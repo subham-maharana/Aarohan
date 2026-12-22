@@ -35,7 +35,7 @@ export function FaqSection() {
   return (
     <section
       id="faq"
-      className="scroll-mt-20 w-full bg-[#FAFAFA] py-20 sm:py-28 px-4 sm:px-6 lg:px-8"
+      className="scroll-mt-20 relative z-20 w-full bg-[#FAFAFA] py-20 sm:py-28 px-4 sm:px-6 lg:px-8"
     >
       <div className="mx-auto flex w-full max-w-[1300px] flex-col lg:flex-row justify-between gap-12 lg:gap-20 px-1 sm:px-4 lg:px-8">
         <div data-animate="fade-up" className="lg:max-w-[348px] pt-2">
@@ -46,37 +46,56 @@ export function FaqSection() {
           </h2>
         </div>
 
-        <div data-animate-group className="flex-1 max-w-[748px] divide-y divide-[#E8E6E0]">
+        <div
+          data-animate-group
+          className="flex-1 max-w-[748px] divide-y divide-[#E8E6E0]"
+        >
           {FAQS.map((item, idx) => {
             const isOpen = openIndex === idx;
+            const panelId = `faq-panel-${idx}`;
             return (
-              <div key={item.q} data-animate="item" className="py-6">
+              <div key={item.q} data-animate="item" className="py-5 sm:py-6">
                 <button
                   type="button"
                   aria-expanded={isOpen}
+                  aria-controls={panelId}
                   onClick={() => setOpenIndex(isOpen ? -1 : idx)}
-                  className="flex w-full items-center justify-between gap-4 text-left cursor-pointer group"
+                  className="flex w-full items-center justify-between gap-4 text-left cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0E0B0A] rounded-md py-1"
                 >
-                  <span className="font-inter font-medium text-base sm:text-lg leading-[26px] tracking-[-0.025em] text-[#0E0B0A] group-hover:text-[#0E0B0AB3] transition-colors">
+                  <span className="font-sans font-medium text-base sm:text-lg leading-[26px] tracking-[-0.025em] text-[#0E0B0A] group-hover:text-[#0E0B0AB3] transition-colors">
                     {item.q}
                   </span>
                   <span
                     aria-hidden="true"
-                    className="relative size-6 shrink-0 flex items-center justify-center"
+                    className={`relative size-8 shrink-0 rounded-full flex items-center justify-center transition-colors duration-200 ${
+                      isOpen
+                        ? "bg-[#0E0B0A] text-white"
+                        : "bg-[#0E0B0A0A] text-[#0E0B0A] group-hover:bg-[#0E0B0A14]"
+                    }`}
                   >
-                    <span className="h-[2px] w-4 rounded-full bg-[#0E0B0A]" />
+                    <span className="h-[1.8px] w-3.5 rounded-full bg-current transition-transform duration-300" />
                     <span
-                      className={`absolute h-4 w-[2px] rounded-full bg-[#0E0B0A] transition-transform duration-200 ${
-                        isOpen ? "scale-y-0" : "scale-y-100"
+                      className={`absolute h-3.5 w-[1.8px] rounded-full bg-current transition-transform duration-300 ease-out ${
+                        isOpen ? "rotate-90 scale-0" : "rotate-0 scale-100"
                       }`}
                     />
                   </span>
                 </button>
-                {isOpen && (
-                  <p className="mt-4 pr-6 font-inter text-sm sm:text-base leading-6 tracking-[-0.02em] text-[#0E0B0AA8]">
-                    {item.a}
-                  </p>
-                )}
+                <div
+                  id={panelId}
+                  role="region"
+                  className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                    isOpen
+                      ? "grid-rows-[1fr] opacity-100"
+                      : "grid-rows-[0fr] opacity-0"
+                  }`}
+                >
+                  <div className="overflow-hidden">
+                    <p className="pt-3 pr-10 font-sans text-sm sm:text-base leading-6 tracking-[-0.02em] text-[#0E0B0AA8]">
+                      {item.a}
+                    </p>
+                  </div>
+                </div>
               </div>
             );
           })}
