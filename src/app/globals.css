@@ -3,19 +3,6 @@
 @theme inline {
   --font-sans: "Geist", system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
-
-  --color-accent: #0e0b0a;
-  --color-accent-hover: #24201e;
-  --color-surface: #fafafa;
-  --color-surface-warm: #fafaf8;
-  --color-ink: #0e0b0a;
-  --color-ink-soft: #111110;
-  --color-muted: #5c5c57;
-  --color-muted-light: #6b6b66;
-}
-
-@utility font-features-* {
-  font-feature-settings: --value([*]);
 }
 
 html {
@@ -84,27 +71,13 @@ body {
   animation: rail-pulse-up 11s cubic-bezier(0.45, 0, 0.55, 1) infinite;
 }
 
-@keyframes marquee-scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.marquee-track {
-  animation: marquee-scroll 26s linear infinite;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .animate-tab-in,
   .rail-pulse-down,
-  .rail-pulse-up,
-  .marquee-track {
+  .rail-pulse-up {
     animation: none;
   }
 }

@@ -94,7 +94,7 @@ export default function Home() {
             >
               <div className="flex flex-col gap-4">
                 <div data-animate="hero">
-                  <SectionBadge label="Closed Club Pilot" />
+                  <SectionBadge label="AI Health" />
                 </div>
                 <h1
                   data-animate="hero"

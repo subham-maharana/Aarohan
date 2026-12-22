@@ -165,7 +165,6 @@ export function WhyNowSection() {
                 </p>
               </div>
               <div
-                data-animate="layer-bars"
                 className="flex flex-col gap-1.5 shrink-0 w-24"
                 aria-hidden="true"
               >
@@ -181,39 +180,37 @@ export function WhyNowSection() {
               </div>
             </article>
 
-            {/* Zero */}
-            <article
+            {/* Zero — full clickable shader-bordered button card */}
+            <a
+              href="#helm"
               data-animate="item"
-              className="flex items-center justify-between gap-5 rounded-2xl border border-[#E3E2DD] bg-[#0E0B0A] p-6 text-white"
+              className="group relative block rounded-2xl p-[2px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0E0B0A] focus-visible:ring-offset-2"
             >
-              <div className="flex flex-col gap-1.5 min-w-0">
-                <div className="font-sans text-3xl sm:text-4xl leading-none tracking-[-0.04em] text-white">
-                  Zero
+              <LiquidMetalBg
+                variant="border"
+                speed={0.85}
+                repetition={3}
+                className="absolute inset-0 size-full"
+              />
+              <div className="relative z-10 flex items-center justify-between gap-5 rounded-[14px] bg-[#0E0B0A] group-hover:bg-[#191614] transition-colors p-6 text-white">
+                <div className="flex flex-col gap-1.5 min-w-0">
+                  <div className="font-sans text-3xl sm:text-4xl leading-none tracking-[-0.04em] text-white">
+                    Zero
+                  </div>
+                  <p className="font-sans text-sm leading-5 text-white/75">
+                    Hardware required to start—Helm runs independently in clubs.
+                  </p>
                 </div>
-                <p className="font-sans text-sm leading-5 text-white/75">
-                  Hardware required to start—Helm runs independently in clubs.
-                </p>
-              </div>
-              <div className="flex flex-col items-end gap-1.5 shrink-0">
-                <a
-                  href="#helm"
-                  className="group relative inline-flex items-center justify-center p-[2px] rounded-md overflow-hidden shadow-[0_2px_4px_rgba(0,0,0,0.2)]"
-                >
-                  <LiquidMetalBg
-                    variant="border"
-                    speed={0.85}
-                    repetition={3}
-                    className="absolute inset-0 size-full"
-                  />
-                  <span className="relative z-10 inline-flex items-center justify-center px-3.5 py-1.5 rounded-[4px] bg-[#F5F5F5] group-hover:bg-white font-mono uppercase text-[11px] leading-4 text-[#0E0B0A] transition-colors whitespace-nowrap">
-                    Helm App
+                <div className="flex flex-col items-end gap-1.5 shrink-0">
+                  <span className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-[#F5F5F5] group-hover:bg-white font-mono uppercase text-xs leading-4 text-[#0E0B0A] transition-colors whitespace-nowrap">
+                    Helm App →
                   </span>
-                </a>
-                <span className="font-mono text-[11px] text-white/50">
-                  + Pilot Ready
-                </span>
+                  <span className="font-mono text-[11px] text-white/50">
+                    + Pilot Ready
+                  </span>
+                </div>
               </div>
-            </article>
+            </a>
           </div>
         </div>
       </div>

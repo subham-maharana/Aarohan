@@ -64,16 +64,15 @@ export function PlatformTabs() {
                 <span className="font-sans font-medium text-sm leading-5.5 text-[#0E0B0A]">
                   {step.code}
                 </span>
-                <div className="group aspect-[1.34444/1] w-full overflow-hidden bg-[#000000] p-6 sm:p-8 flex items-center justify-center">
+                <div className="aspect-[1.34444/1] w-full overflow-hidden bg-[#000000] p-6 sm:p-8 flex items-center justify-center">
                   <img
-                    data-animate="platform-media"
                     src={step.image}
                     alt={step.alt}
                     width={800}
                     height={595}
                     loading="lazy"
                     decoding="async"
-                    className="size-full object-contain will-change-transform transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="size-full object-contain"
                   />
                 </div>
               </div>

@@ -207,30 +207,7 @@ export function GsapAnimations() {
             );
           });
 
-          // 9. PlatformTabs: Dark icon visuals scale, glide & fade unmistakably with scroll
-          const platformMedia = gsap.utils.toArray<HTMLElement>(
-            "[data-animate='platform-media']"
-          );
-          platformMedia.forEach((img, i) => {
-            gsap.fromTo(
-              img,
-              { scale: 0.84, yPercent: 9, opacity: 0.3 },
-              {
-                scale: 1.04,
-                yPercent: -6,
-                opacity: 1,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: img,
-                  start: `top ${94 - i * 3}%`,
-                  end: "bottom 12%",
-                  scrub: 0.5,
-                },
-              }
-            );
-          });
-
-          // 10. Why Now: Metric count-ups scrub forward down / backward up
+          // 9. Why Now: Metric count-ups scrub forward down / backward up
           const counters = gsap.utils.toArray<HTMLElement>("[data-count-to]");
           counters.forEach((el) => {
             const target = Number(el.dataset.countTo ?? 0);
