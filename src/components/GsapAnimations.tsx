@@ -230,90 +230,73 @@ export function GsapAnimations() {
             });
           });
 
-          // 11. Why Now: Growth curve draw + area fade scrub both ways
-          const growthLine = document.querySelector<SVGPathElement>(
-            "[data-animate='growth-line']"
+          // 10. Why Now: Honest 2-season bar chart rises & settles with scroll
+          const growBars = gsap.utils.toArray<HTMLElement>(
+            "[data-animate='bar-grow']"
           );
-          if (growthLine && typeof growthLine.getTotalLength === "function") {
-            const length = growthLine.getTotalLength();
+          if (growBars.length) {
             gsap.fromTo(
-              growthLine,
+              growBars,
+              { scaleY: 0, transformOrigin: "bottom center" },
+              {
+                scaleY: 1,
+                stagger: 0.14,
+                ease: "power2.out",
+                scrollTrigger: {
+                  trigger: growBars[0],
+                  start: "top 95%",
+                  end: "top 58%",
+                  scrub: 0.45,
+                },
+              }
+            );
+          }
+
+          // 11. Why Now: Dual IMU + sEMG signal traces draw smoothly both ways
+          const signalLines = gsap.utils.toArray<SVGPathElement>(
+            "[data-animate='signal-line']"
+          );
+          signalLines.forEach((line) => {
+            if (typeof line.getTotalLength !== "function") return;
+            const length = line.getTotalLength();
+            gsap.fromTo(
+              line,
               { strokeDasharray: length, strokeDashoffset: length },
               {
                 strokeDashoffset: 0,
                 ease: "none",
                 scrollTrigger: {
-                  trigger: growthLine,
-                  start: "top 92%",
-                  end: "top 40%",
-                  scrub: 0.5,
-                },
-              }
-            );
-          }
-
-          const growthArea = document.querySelector<SVGPathElement>(
-            "[data-animate='growth-area']"
-          );
-          if (growthArea) {
-            gsap.fromTo(
-              growthArea,
-              { opacity: 0 },
-              {
-                opacity: 1,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: growthArea,
-                  start: "top 86%",
-                  end: "top 40%",
-                  scrub: 0.5,
-                },
-              }
-            );
-          }
-
-          // 12. Why Now: Stacked 3-layer bars & Coach Gate bar scrub both ways
-          const layerBars = gsap.utils.toArray<HTMLElement>(
-            "[data-animate='layer-bars']"
-          );
-          layerBars.forEach((group) => {
-            const bars = group.querySelectorAll<HTMLElement>("span");
-            gsap.fromTo(
-              bars,
-              { scaleX: 0, transformOrigin: "right center" },
-              {
-                scaleX: 1,
-                stagger: 0.18,
-                ease: "power2.out",
-                scrollTrigger: {
-                  trigger: group,
-                  start: "top 92%",
-                  end: "top 55%",
+                  trigger: line,
+                  start: "top 94%",
+                  end: "top 56%",
                   scrub: 0.45,
                 },
               }
             );
           });
 
-          const coachBar = document.querySelector<HTMLElement>(
-            "[data-animate='coach-bar']"
+          // 12. Why Now: Descending AI cost step bars animate on scroll
+          const costSteps = gsap.utils.toArray<HTMLElement>(
+            "[data-animate='cost-steps']"
           );
-          if (coachBar) {
+          costSteps.forEach((group) => {
+            const bars = group.querySelectorAll<HTMLElement>("div > span");
             gsap.fromTo(
-              coachBar,
-              { scaleX: 0 },
+              bars,
+              { scaleY: 0, transformOrigin: "bottom center" },
               {
-                scaleX: 1,
+                scaleY: 1,
+                stagger: 0.1,
                 ease: "power2.out",
                 scrollTrigger: {
-                  trigger: coachBar,
-                  start: "top 92%",
-                  end: "top 55%",
+                  trigger: group,
+                  start: "top 94%",
+                  end: "top 60%",
                   scrub: 0.45,
                 },
               }
             );
-          }
+          });
 
           // 13. Now/Next/Later ruler-tick dramatic wave cascade
           const rulers = gsap.utils.toArray<HTMLElement>("[data-animate='ruler']");

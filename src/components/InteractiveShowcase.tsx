@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { LiquidMetalBg } from "./LiquidMetalBg";
 
 interface InteractiveShowcaseProps {
@@ -13,10 +13,8 @@ export function InteractiveShowcase({
   imageAlt,
 }: InteractiveShowcaseProps) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const targetRef = useRef({ x: 0, y: 0 });
-  const currentRef = useRef({ x: 0, y: 0 });
-  const rafRef = useRef<number | null>(null);
-  const [motion, setMotion] = useState({ x: 0, y: 0 });
+  const bgLayerRef = useRef<HTMLDivElement>(null);
+  const cardRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const prefersReduced =
@@ -24,44 +22,54 @@ export function InteractiveShowcase({
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (prefersReduced) return;
 
+    const el = containerRef.current;
+    if (!el) return;
+
+    const target = { x: 0, y: 0 };
+    const cur = { x: 0, y: 0 };
+    let rafId: number | null = null;
     let running = false;
 
+    const applyTransforms = () => {
+      if (bgLayerRef.current) {
+        bgLayerRef.current.style.transform = `translate3d(${cur.x * -12}px, ${cur.y * -10}px, 0) scale(1.02)`;
+      }
+      if (cardRef.current) {
+        cardRef.current.style.transform = `rotateX(${-cur.y * 0.75}deg) rotateY(${cur.x * 0.9}deg)`;
+      }
+    };
+
     const tick = () => {
-      const target = targetRef.current;
-      const cur = currentRef.current;
       cur.x += (target.x - cur.x) * 0.08;
       cur.y += (target.y - cur.y) * 0.08;
-      setMotion({ x: cur.x, y: cur.y });
+      applyTransforms();
 
       if (Math.abs(target.x - cur.x) + Math.abs(target.y - cur.y) > 0.002) {
-        rafRef.current = requestAnimationFrame(tick);
+        rafId = requestAnimationFrame(tick);
       } else {
         running = false;
+        rafId = null;
       }
     };
 
     const start = () => {
       if (!running) {
         running = true;
-        rafRef.current = requestAnimationFrame(tick);
+        rafId = requestAnimationFrame(tick);
       }
     };
-
-    const el = containerRef.current;
-    if (!el) return;
 
     const onMove = (e: PointerEvent) => {
       const r = el.getBoundingClientRect();
       if (!r.width || !r.height) return;
-      targetRef.current = {
-        x: Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1)),
-        y: Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1)),
-      };
+      target.x = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+      target.y = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
       start();
     };
 
     const onLeave = () => {
-      targetRef.current = { x: 0, y: 0 };
+      target.x = 0;
+      target.y = 0;
       start();
     };
 
@@ -70,7 +78,7 @@ export function InteractiveShowcase({
     return () => {
       el.removeEventListener("pointermove", onMove);
       el.removeEventListener("pointerleave", onLeave);
-      if (rafRef.current !== null) cancelAnimationFrame(rafRef.current);
+      if (rafId !== null) cancelAnimationFrame(rafId);
     };
   }, []);
 
@@ -80,12 +88,11 @@ export function InteractiveShowcase({
       className="relative flex w-full items-center justify-center p-4 sm:p-8 lg:p-14 overflow-hidden bg-[#AAAAAC]"
       style={{ perspective: "1400px" }}
     >
-      {/* Default Paper LiquidMetal shader with subtle parallax overscan */}
+      {/* Default Paper LiquidMetal shader with direct DOM ref parallax */}
       <div
+        ref={bgLayerRef}
         className="pointer-events-none absolute -inset-[6%] will-change-transform"
-        style={{
-          transform: `translate3d(${motion.x * -12}px, ${motion.y * -10}px, 0) scale(1.02)`,
-        }}
+        style={{ transform: "translate3d(0px, 0px, 0) scale(1.02)" }}
       >
         <LiquidMetalBg
           variant="light"
@@ -101,10 +108,8 @@ export function InteractiveShowcase({
       </div>
 
       <div
+        ref={cardRef}
         className="relative z-10 w-full max-w-[1016px] p-2 sm:p-2.5 rounded-[16px] sm:rounded-[20px] border border-white/75 bg-white/30 backdrop-blur-md shadow-[0_24px_80px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.85),inset_0_-1px_1px_rgba(255,255,255,0.5)] will-change-transform"
-        style={{
-          transform: `rotateX(${-motion.y * 0.75}deg) rotateY(${motion.x * 0.9}deg)`,
-        }}
       >
         <div
           className="aspect-[1901/1398] w-full rounded-[10px] sm:rounded-[14px] overflow-hidden shadow-[0_4px_24px_rgba(0,0,0,0.08)] isolate"
